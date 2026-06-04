@@ -1,0 +1,20 @@
+{
+  "id": "statues-ose",
+  "title": "Statues — An Adventure for OSE",
+  "description": "A Foundry VTT compendium module for 'Statues' by Karel M., an urban mystery adventure for 3-5 characters of 1st to 4th level. Converted to Old-School Essentials. Includes all monsters, named NPCs, magic items, spells, special rules, random encounter tables, and full journal entries with GM notes and player handouts.",
+  "version": "1.0.0",
+  "compatibility": { "minimum": "11", "verified": "12" },
+  "authors": [{ "name": "OSE Conversion by prizrenbucpapaj-sudo" }],
+  "packs": [
+    { "name": "monsters",    "label": "Statues — Monsters",           "path": "packs/monsters.db",    "type": "Actor",        "system": "ose" },
+    { "name": "characters",  "label": "Statues — NPCs & Characters",  "path": "packs/characters.db",  "type": "Actor",        "system": "ose" },
+    { "name": "magic-items", "label": "Statues — Magic Items",        "path": "packs/magic-items.db", "type": "Item",         "system": "ose" },
+    { "name": "spells",      "label": "Statues — Spells & Traps",     "path": "packs/spells.db",      "type": "Item",         "system": "ose" },
+    { "name": "abilities",   "label": "Statues — Abilities & Rules",  "path": "packs/abilities.db",   "type": "Item",         "system": "ose" },
+    { "name": "tables",      "label": "Statues — Random Tables",      "path": "packs/tables.db",      "type": "RollTable"                    },
+    { "name": "journal",     "label": "Statues — Journal & Handouts", "path": "packs/journal.db",     "type": "JournalEntry"                 }
+  ],
+  "manifest": "https://raw.githubusercontent.com/prizrenbucpapaj-sudo/statues-ose/main/module.json",
+  "download":  "https://github.com/prizrenbucpapaj-sudo/statues-ose/archive/refs/heads/main.zip",
+  "url":       "https://github.com/prizrenbucpapaj-sudo/statues-ose"
+}
